@@ -1,25 +1,240 @@
 {
   "projects": [
     {
-      "title": "Premier projet à venir",
-      "tags": ["Bientôt"],
-      "image": "",
-      "description": "Notre premier projet client sera présenté ici très prochainement.",
-      "link": ""
+      "slug": "axial-design",
+      "title": "axial design",
+      "tags": [
+        "B2B",
+        "Interviews",
+        "Trends"
+      ],
+      "image": "assets/portfolio/axial-design-film.jpg",
+      "video": "assets/portfolio/axial-design-extrait.mp4",
+      "highlight": "155 000 vues sur un seul reel",
+      "secteur": "Créateur d'espaces sur-mesure · agencement, exposition, identité",
+      "depuis": "Accompagnement mensuel depuis avril 2026",
+      "description": "axial design conçoit des espaces sur-mesure. Depuis avril 2026, nous racontons l'entreprise à travers celles et ceux qui la font : interviews au Studio 86, portraits des métiers, temps forts et trends d'équipe.",
+      "kpis": [
+        {
+          "value": "279 000",
+          "label": "vues cumulées sur les 24 derniers reels"
+        },
+        {
+          "value": "155 000",
+          "label": "vues pour la trend « ordi pancake », 255 fois le nombre d'abonnés"
+        },
+        {
+          "value": "12 sur 24",
+          "label": "reels au-delà de 1 000 vues"
+        },
+        {
+          "value": "8 mois",
+          "label": "de collaboration continue"
+        }
+      ],
+      "kpiSource": "Compteurs publics Instagram du compte @axial_design (608 abonnés), relevés le 15 décembre 2026 sur les reels publiés du 6 août au 15 décembre 2026.",
+      "sections": [
+        {
+          "title": "Notre parti pris",
+          "text": "Montrer les personnes et les savoir-faire derrière chaque projet. Plutôt que de publier uniquement des réalisations, on donne la parole aux équipes, sur le métier comme sur la vie du bureau."
+        },
+        {
+          "title": "Ce qu'on produit",
+          "text": "Des interviews tournées au Studio 86, le studio aménagé par axial design ; un portrait de chaque collaborateur et de chaque métier ; la couverture des temps forts, de la soirée anniversaire aux salons ; des trends d'humour jouées par l'équipe ; des carrousels Instagram à la direction artistique de la marque."
+        },
+        {
+          "title": "Résultats",
+          "text": "Deux trends d'équipe ont largement dépassé le cercle des abonnés : « ordi pancake » avec 155 000 vues et « Quand ta collègue préférée est de retour de vacances » avec 82 200 vues."
+        }
+      ],
+      "socials": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/axial_design/"
+        },
+        {
+          "label": "Tous les liens",
+          "url": "https://linktr.ee/axial_design"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/portfolio/axial-design-film.mp4",
+          "poster": "assets/portfolio/axial-design-film.jpg",
+          "caption": "« axial design, le sens du… » · film choral au Studio 86"
+        },
+        {
+          "src": "assets/portfolio/axial-design-ordi-pancake.mp4",
+          "poster": "assets/portfolio/axial-design-ordi-pancake.jpg",
+          "caption": "Trend d'équipe « ordi pancake » · 155 000 vues"
+        },
+        {
+          "src": "assets/portfolio/axial-design-aftermovie-salon.mp4",
+          "poster": "assets/portfolio/axial-design-aftermovie-salon.jpg",
+          "caption": "Aftermovie de salon"
+        },
+        {
+          "src": "assets/portfolio/axial-design-presentation-carla.mp4",
+          "poster": "assets/portfolio/axial-design-presentation-carla.jpg",
+          "caption": "Portrait métier"
+        }
+      ]
     },
     {
-      "title": "Deuxième projet à venir",
-      "tags": ["Bientôt"],
-      "image": "",
-      "description": "",
-      "link": ""
+      "slug": "poderm",
+      "title": "PODERM",
+      "tags": [
+        "Marque",
+        "Trends",
+        "UGC"
+      ],
+      "image": "assets/portfolio/poderm-trend-noel.jpg",
+      "video": "assets/portfolio/poderm-trend-noel.mp4",
+      "highlight": "Trends, UGC et vidéos produit",
+      "secteur": "Experts suisses du soin des ongles et des pieds",
+      "depuis": "Production photo et vidéo depuis l'été 2026",
+      "description": "Marque suisse fondée par un podologue et distribuée dans plus de 9 000 pharmacies, PODERM nous confie une partie de ses contenus : trends saisonnières, vidéos UGC pour la publicité, routines produit et vidéos pour son site.",
+      "kpis": [
+        {
+          "value": "27,9 k",
+          "label": "abonnés sur le compte Instagram de la marque"
+        },
+        {
+          "value": "9 000+",
+          "label": "pharmacies où la marque est distribuée"
+        },
+        {
+          "value": "4",
+          "label": "formats produits : trends, UGC publicitaires, routines, vidéos du site"
+        }
+      ],
+      "kpiSource": "Abonnés et points de vente : profil Instagram @podermprofessional, relevé le 15 décembre 2026.",
+      "sections": [
+        {
+          "title": "Notre parti pris",
+          "text": "Des images à la hauteur d'une marque vendue en pharmacie : lumière soignée, gestes précis, produit toujours lisible. Et des formats plus spontanés pour la publicité, tournés comme le ferait une cliente."
+        },
+        {
+          "title": "Ce qu'on produit",
+          "text": "Des trends tournées en décor, comme le défilé de flacons de Noël ; des vidéos UGC publicitaires, déclinées en plusieurs accroches pour tester celle qui fonctionne le mieux ; des routines et applications produit ; la vidéo d'en-tête de Noël du site, avec ses déclinaisons photo."
+        }
+      ],
+      "socials": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/podermprofessional/"
+        },
+        {
+          "label": "Tous les liens",
+          "url": "https://linktr.ee/podermprofessional"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/portfolio/poderm-trend-noel.mp4",
+          "poster": "assets/portfolio/poderm-trend-noel.jpg",
+          "caption": "Trend de Noël · défilé de flacons"
+        },
+        {
+          "src": "assets/portfolio/poderm-ugc-calendrier-avent.mp4",
+          "poster": "assets/portfolio/poderm-ugc-calendrier-avent.jpg",
+          "caption": "UGC publicitaire · calendrier de l'Avent"
+        },
+        {
+          "src": "assets/portfolio/poderm-routine.mp4",
+          "poster": "assets/portfolio/poderm-routine.jpg",
+          "caption": "Routine et application produit"
+        },
+        {
+          "src": "assets/portfolio/poderm-trend-automne.mp4",
+          "poster": "assets/portfolio/poderm-trend-automne.jpg",
+          "caption": "Trend · octobre 2026"
+        }
+      ]
     },
     {
-      "title": "Troisième projet à venir",
-      "tags": ["Bientôt"],
-      "image": "",
-      "description": "",
-      "link": ""
+      "slug": "super-u-pontcharra",
+      "title": "Super U Pontcharra",
+      "tags": [
+        "Commerce",
+        "Humour",
+        "Promos"
+      ],
+      "image": "assets/portfolio/super-u-pontcharra-reel.jpg",
+      "video": "assets/portfolio/super-u-pontcharra-reel.mp4",
+      "highlight": "87 300 vues en deux mois",
+      "secteur": "Supermarché et drive · Pontcharra (Isère)",
+      "depuis": "Accompagnement mensuel depuis l'été 2026",
+      "description": "Le Super U de Pontcharra nous confie ses reels chaque mois. Les équipes du magasin jouent les situations du quotidien, et chaque temps fort commercial a son format.",
+      "kpis": [
+        {
+          "value": "87 300",
+          "label": "vues cumulées sur les 30 derniers reels"
+        },
+        {
+          "value": "11 200",
+          "label": "vues pour le reel le plus vu de la période"
+        },
+        {
+          "value": "6",
+          "label": "reels au-delà de 5 000 vues, plus de 3 fois le nombre d'abonnés"
+        },
+        {
+          "value": "3 à 4",
+          "label": "reels publiés chaque semaine"
+        }
+      ],
+      "kpiSource": "Compteurs publics Instagram du compte @superupontcharra (1 604 abonnés), relevés le 15 décembre 2026 sur les reels publiés du 18 octobre au 15 décembre 2026.",
+      "sections": [
+        {
+          "title": "Notre parti pris",
+          "text": "Faire des équipes les héros du compte. Un supermarché de proximité se joue sur les visages : ceux que les clients croisent chaque semaine en caisse et en rayon."
+        },
+        {
+          "title": "Ce qu'on produit",
+          "text": "Une série d'humour sur la vie de magasin, des retraités du samedi matin à la façon dont les clients voient les employés ; les temps forts commerciaux comme le Black Friday, Noël ou les offres du jeudi ; des formats rayon par rayon, des fruits et légumes à la poissonnerie."
+        },
+        {
+          "title": "Résultats",
+          "text": "En deux mois, 30 reels ont cumulé environ 87 300 vues. La moitié dépasse 1 690 vues, soit plus que le nombre d'abonnés du compte : les vidéos touchent bien au-delà des clients déjà abonnés."
+        }
+      ],
+      "socials": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/superupontcharra/"
+        },
+        {
+          "label": "TikTok",
+          "url": "https://www.tiktok.com/@supontcharra"
+        },
+        {
+          "label": "Drive",
+          "url": "https://www.coursesu.com/drive-superu-pontcharra"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/portfolio/super-u-pontcharra-reel.mp4",
+          "poster": "assets/portfolio/super-u-pontcharra-reel.jpg",
+          "caption": "« Les retraités aux courses un samedi matin à 10 h » · 6 875 vues"
+        },
+        {
+          "src": "assets/portfolio/super-u-pontcharra-clients.mp4",
+          "poster": "assets/portfolio/super-u-pontcharra-clients.jpg",
+          "caption": "« Comment les clients te voient » · 6 747 vues"
+        },
+        {
+          "src": "assets/portfolio/super-u-pontcharra-black-friday.mp4",
+          "poster": "assets/portfolio/super-u-pontcharra-black-friday.jpg",
+          "caption": "Black Friday · temps fort commercial"
+        },
+        {
+          "src": "assets/portfolio/super-u-pontcharra-noel.mp4",
+          "poster": "assets/portfolio/super-u-pontcharra-noel.jpg",
+          "caption": "Opération de Noël en magasin"
+        }
+      ]
     }
   ]
 }
