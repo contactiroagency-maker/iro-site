@@ -346,7 +346,8 @@
     display:flex;align-items:center;justify-content:center;
     position:relative;overflow:hidden;
   }
-  .port-media img,.port-media video{width:100%;height:100%;object-fit:cover;display:block;}
+  .port-media img,.port-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+  @supports not (aspect-ratio:1/1){.port-media{height:0;padding-top:125%;}}
   .port-placeholder{
     font-family:'Bebas Neue',sans-serif;
     font-size:13px;letter-spacing:2px;color:var(--cream-dim);
@@ -367,6 +368,7 @@
   .lightbox{
     position:fixed;inset:0;z-index:400;
     background:rgba(10,10,10,0.94);
+    -webkit-backdrop-filter:blur(14px);
     backdrop-filter:blur(14px);
     display:flex;align-items:center;justify-content:center;
     padding:24px;
@@ -397,7 +399,7 @@
   .lightbox-body p{color:var(--cream-dim);font-size:15px;line-height:1.6;margin-bottom:20px;}
 
   /* Fiche projet (étude de cas) */
-  .lightbox-inner{display:block;max-width:1060px;overflow-y:auto;max-height:90vh;overscroll-behavior:contain;}
+  .lightbox-inner{display:block;max-width:1060px;overflow-y:auto;-webkit-overflow-scrolling:touch;max-height:90vh;max-height:90dvh;overscroll-behavior:contain;}
   .cs{position:relative;padding:48px 48px 44px;}
   .cs .lightbox-close{position:fixed;top:18px;right:18px;z-index:5;width:44px;height:44px;border-radius:999px;background:rgba(22,21,19,.92);border:1px solid var(--cream-faint);}
   .cs .kicker{display:block;margin-bottom:12px;}
@@ -413,7 +415,9 @@
   .cs-kpi-l{display:block;margin-top:8px;font-size:13px;line-height:1.45;color:var(--cream-dim);}
   .cs-source{margin-top:10px;font-size:11.5px;line-height:1.5;color:var(--cream-dim);}
   .cs-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px;}
-  .cs-item video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block;}
+  .cs-frame{position:relative;width:100%;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;}
+  @supports not (aspect-ratio:1/1){.cs-frame{height:0;padding-top:177.78%;}}
+  .cs-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
   .cs-item figcaption{margin-top:9px;font-size:12.5px;line-height:1.45;color:var(--cream-dim);}
   .cs-cover{width:100%;border-radius:20px;margin-top:32px;display:block;}
   .cs-secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:40px;}
@@ -428,7 +432,7 @@
   }
   @media (max-width:600px){
     .lightbox{padding:8px;}
-    .lightbox-inner{max-height:96vh;}
+    .lightbox-inner{max-height:96vh;max-height:96dvh;}
     .cs{padding:34px 20px 28px;}
     .cs-kpis{grid-template-columns:1fr 1fr;}
     .cs-kpi{padding:16px 14px 14px;border-radius:18px;}
@@ -569,6 +573,7 @@
     .portfolio-grid::-webkit-scrollbar{display:none;}
     .port-card{flex:0 0 72%;scroll-snap-align:start;}
     .port-media{aspect-ratio:9/14;}
+    @supports not (aspect-ratio:1/1){.port-media{padding-top:155.6%;}}
   }
 
   /* Secteurs : pilules un peu plus compactes sur mobile */
@@ -1147,7 +1152,7 @@ function renderPortfolio(){
     <div class="port-card" data-index="${i}" data-cursor="Voir">
       <div class="port-media">
         ${p.video
-          ? `<video src="${p.video}"${p.image ? ` poster="${p.image}"` : ''} muted loop playsinline preload="none" aria-label="${p.title}"></video>`
+          ? `<video src="${p.video}"${p.image ? ` poster="${p.image}"` : ''} width="720" height="1280" muted loop playsinline webkit-playsinline preload="metadata" aria-label="${p.title}"></video>`
           : p.image ? `<img src="${p.image}" alt="${p.title}" loading="lazy">` : `<span class="port-placeholder">${p.title}</span>`}
       </div>
       <div class="port-info">
@@ -1169,7 +1174,7 @@ function renderPortfolio(){
     const io = new IntersectionObserver(entries => entries.forEach(e => {
       if (e.isIntersecting) { e.target.play().catch(() => {}); } else { e.target.pause(); }
     }), { threshold: 0.4 });
-    clips.forEach(v => io.observe(v));
+    clips.forEach(v => { v.muted = true; v.defaultMuted = true; io.observe(v); });
   }
 }
 
@@ -1185,7 +1190,7 @@ function openLightbox(p){
   if (!gallery.length && (p.reel || p.video)) gallery = [{ src: p.reel || p.video, poster: p.image, caption: '' }];
   const galleryHtml = gallery.map(g => `
     <figure class="cs-item">
-      <video src="${g.src}"${g.poster ? ` poster="${g.poster}"` : ''} controls playsinline preload="none" muted></video>
+      <div class="cs-frame"><video src="${g.src}"${g.poster ? ` poster="${g.poster}"` : ''} width="720" height="1280" controls playsinline webkit-playsinline preload="metadata" muted></video></div>
       ${g.caption ? `<figcaption>${g.caption}</figcaption>` : ''}
     </figure>`).join('');
   const meta = [p.secteur, p.depuis].filter(Boolean).join(' · ');
