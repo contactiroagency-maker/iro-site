@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>Vidéos pour réseaux sociaux à Annecy — IRO Agency</title>
+<meta name="description" content="Stratégie, tournage et montage de vos reels Instagram et TikTok, de 1 à 3 vidéos par semaine. Une équipe basée à Annecy qui tourne chez vous.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://iro-agency.com/reseaux-sociaux/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="IRO Agency">
+<meta property="og:url" content="https://iro-agency.com/reseaux-sociaux/">
+<meta property="og:title" content="Des vidéos qui font venir des clients. Tournées chez vous.">
+<meta property="og:description" content="Stratégie, tournage et montage de vos reels Instagram et TikTok. Une équipe basée à Annecy.">
+<meta property="og:image" content="https://iro-agency.com/assets/og-iro.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="preload" as="image" href="/assets/lp/axial-design-ordi-pancake-boucle.jpg">
+<style>
+  .lp{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,48px);}
+  .lp section{padding:72px 0;}
+  .lp h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(38px,6vw,64px);line-height:.95;text-transform:uppercase;letter-spacing:.5px;}
+  .lp .lead{margin-top:16px;color:var(--cream-dim);font-size:16px;line-height:1.6;max-width:620px;}
+  .dot{color:var(--accent);}
+
+  /* En-tête */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 40px!important;}
+  .hero h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(50px,7.4vw,96px);line-height:.92;text-transform:uppercase;letter-spacing:.5px;}
+  .hero .sub{margin-top:22px;font-size:18px;line-height:1.55;max-width:520px;}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;}
+  .btn.big{padding:17px 30px;font-size:15.5px;}
+  .offer{margin-top:14px;font-size:13.5px;color:var(--cream-dim);}
+  .reels{display:flex;gap:14px;justify-content:center;align-items:center;}
+  .reel{position:relative;flex:1 1 0;max-width:210px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#111;box-shadow:0 18px 50px rgba(0,0,0,.45);}
+  .reel video,.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .reel:nth-child(1){transform:rotate(-4deg) translateY(16px);}
+  .reel:nth-child(2){transform:translateY(-14px);z-index:1;}
+  .reel:nth-child(3){transform:rotate(4deg) translateY(16px);}
+  .reel span{position:absolute;left:10px;bottom:10px;font-size:11px;letter-spacing:.6px;background:rgba(10,10,10,.72);padding:5px 10px;border-radius:999px;}
+  .logos{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;padding:26px 0 8px!important;border-top:1px solid var(--cream-faint);}
+  .logos small{font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--cream-dim);}
+  .logos b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:26px;letter-spacing:1px;text-transform:uppercase;opacity:.9;}
+
+  /* Problème */
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;}
+  .pain{border:1px solid var(--cream-faint);border-radius:24px;padding:26px 24px;background:var(--card);}
+  .pain strong{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:32px;text-transform:uppercase;line-height:1;}
+  .pain p{margin-top:10px;color:var(--cream-dim);font-size:15px;line-height:1.55;}
+
+  /* Méthode */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px;counter-reset:s;}
+  .step{border-radius:24px;padding:24px 22px 26px;background:var(--cream);color:var(--black);}
+  .step:nth-child(2){background:var(--accent);color:var(--cream);}
+  .step .n{font-size:12px;letter-spacing:2px;opacity:.7;}
+  .step h3{margin-top:26px;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;line-height:1;}
+  .step p{margin-top:8px;font-size:14.5px;line-height:1.5;opacity:.85;}
+  .promises{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px;margin-top:30px;}
+  .promises li{position:relative;padding-left:22px;font-size:15px;line-height:1.5;color:var(--cream-dim);}
+  .promises li::before{content:'+';position:absolute;left:0;color:var(--accent);font-weight:700;}
+
+  /* Réalisations */
+  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;}
+  .case{display:block;border:1px solid var(--cream-faint);border-radius:26px;padding:12px 12px 18px;background:var(--card);transition:border-color .2s ease,transform .2s ease;}
+  .case:hover{border-color:var(--cream-dim);transform:translateY(-4px);}
+  .case .reel{max-width:none;border-radius:18px;box-shadow:none;transform:none!important;}
+  .case h3{margin:16px 6px 0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;line-height:1;}
+  .case .hl{margin:6px 6px 0;font-size:14.5px;}
+  .case .sect{margin:4px 6px 0;font-size:12.5px;color:var(--cream-dim);line-height:1.45;}
+  .case .more{display:inline-block;margin:12px 6px 0;font-size:13px;text-decoration:underline;text-underline-offset:3px;color:var(--cream-dim);}
+  .figures{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px;}
+  .fig{border:1px solid var(--cream-faint);border-radius:20px;padding:18px 18px 16px;}
+  .fig b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:44px;line-height:1;}
+  .fig span{display:block;margin-top:6px;font-size:13px;line-height:1.45;color:var(--cream-dim);}
+  .src{margin-top:10px;font-size:12px;color:var(--cream-dim);}
+
+  /* Inclus + tournage test */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:34px;}
+  .box{border:1px solid var(--cream-faint);border-radius:28px;padding:30px 28px;background:var(--card);}
+  .box h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;line-height:1;}
+  .box ul{list-style:none;margin-top:18px;display:grid;gap:10px;}
+  .box li{position:relative;padding-left:22px;font-size:15px;line-height:1.5;}
+  .box li::before{content:'+';position:absolute;left:0;color:var(--accent);font-weight:700;}
+  .box p{margin-top:14px;color:var(--cream-dim);font-size:15px;line-height:1.6;}
+  .box.test{background:var(--accent);border-color:var(--accent);}
+  .box.test p{color:rgba(245,240,225,.88);}
+  .box.test .btn{margin-top:22px;border-color:var(--cream);}
+  .box.test .btn:hover{background:var(--cream);color:var(--accent);}
+
+  /* FAQ */
+  .faq{display:grid;gap:10px;margin-top:30px;max-width:860px;}
+  .faq details{border:1px solid var(--cream-faint);border-radius:20px;padding:20px 22px;}
+  .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:16px;font-weight:600;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:'+';color:var(--accent);font-size:22px;line-height:1;transition:transform .2s ease;}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq details p{margin-top:12px;color:var(--cream-dim);font-size:15px;line-height:1.6;}
+
+  /* Formulaire */
+  .ask{border-radius:32px;background:var(--cream);color:var(--black);padding:44px clamp(22px,4vw,52px)!important;margin:24px 0 72px;}
+  .ask h2{color:var(--black);}
+  .ask .lead{color:rgba(10,10,10,.68);}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px;margin-top:30px;}
+  .f{display:flex;flex-direction:column;gap:7px;}
+  .f.full{grid-column:1/-1;}
+  .f label{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:rgba(10,10,10,.66);font-weight:600;}
+  .f label i{font-style:normal;color:var(--accent);}
+  .f input,.f select,.f textarea{width:100%;font:inherit;font-size:16px;color:var(--black);background:#fffdf7;border:1.5px solid rgba(10,10,10,.16);border-radius:14px;padding:14px 15px;-webkit-appearance:none;appearance:none;}
+  .f select{background-image:linear-gradient(45deg,transparent 50%,#0a0a0a 50%),linear-gradient(135deg,#0a0a0a 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px;}
+  .f textarea{min-height:92px;resize:vertical;}
+  .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--black);}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chips label{text-transform:none;letter-spacing:0;font-size:14.5px;font-weight:500;color:var(--black);}
+  .chips input{position:absolute;opacity:0;pointer-events:none;}
+  .chips span{display:inline-block;border:1.5px solid rgba(10,10,10,.18);border-radius:999px;padding:10px 16px;background:#fffdf7;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease;}
+  .chips input:checked+span{background:var(--black);color:var(--cream);border-color:var(--black);}
+  .chips input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px;}
+  .send{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:6px;}
+  .send .btn{background:var(--black);color:var(--cream);border-color:var(--black);font-family:inherit;font-size:16px;padding:18px 34px;cursor:pointer;}
+  .send .btn:hover{background:var(--accent);border-color:var(--accent);}
+  .send .btn[disabled]{opacity:.6;cursor:wait;}
+  .send small{font-size:12.5px;line-height:1.5;color:rgba(10,10,10,.62);max-width:420px;}
+  .send small a{text-decoration:underline;text-underline-offset:2px;}
+  .err{grid-column:1/-1;display:none;background:#fde3df;color:#7a1810;border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.5;}
+  .err a{text-decoration:underline;}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+
+  .sticky-cta{display:none;}
+
+  @media (max-width:980px){
+    .hero{grid-template-columns:1fr;gap:34px;padding-top:34px!important;}
+    .steps{grid-template-columns:1fr 1fr;}
+    .figures{grid-template-columns:1fr 1fr;}
+    .split{grid-template-columns:1fr;}
+  }
+  @media (max-width:720px){
+    .lp section{padding:56px 0;}
+    .hero .sub{font-size:16.5px;}
+    .hero-ctas .btn{width:100%;text-align:center;}
+    .reels{gap:8px;}
+    .reel{border-radius:16px;}
+    .reel span{display:none;}
+    .pains{grid-template-columns:1fr;}
+    .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-right:calc(-1*clamp(20px,5vw,48px));padding-right:20px;scrollbar-width:none;}
+    .steps::-webkit-scrollbar{display:none;}
+    .step{flex:0 0 74%;scroll-snap-align:start;}
+    .promises{grid-template-columns:1fr;}
+    .cases{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-right:calc(-1*clamp(20px,5vw,48px));padding-right:20px;scrollbar-width:none;}
+    .cases::-webkit-scrollbar{display:none;}
+    .case{flex:0 0 72%;scroll-snap-align:start;}
+    .fig b{font-size:36px;}
+    .form{grid-template-columns:1fr;}
+    .ask{border-radius:26px;margin:8px 0 56px;}
+    .send .btn{width:100%;text-align:center;}
+    .sticky-cta{display:block;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;text-align:center;background:var(--cream);color:var(--black);border-radius:999px;padding:16px 20px;font-size:15px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .25s ease,opacity .25s ease;}
+    .sticky-cta.hide{transform:translateY(140%);opacity:0;pointer-events:none;}
+  }
+  @media (prefers-reduced-motion:reduce){.case,.sticky-cta{transition:none;}}
+</style>
+</head>
+<body>
+<header class="pg-head">
+  <a class="pg-logo" href="/"><img src="/assets/logo-iro-sm.webp" alt="IRO Agency — accueil" width="51" height="34"></a>
+  <a class="btn filled" href="#demande">Mes 3 idées de reels +</a>
+</header>
+
+<main class="lp">
+  <section class="hero">
+    <div>
+      <span class="kicker">Agence de contenus vidéo · Annecy</span>
+      <h1 id="lpTitle">Des vidéos qui font venir des clients<span class="dot">.</span> Tournées chez vous<span class="dot">.</span></h1>
+      <p class="sub">Stratégie, tournage et montage de vos reels Instagram et TikTok, de 1 à 3 vidéos par semaine. Une équipe basée à Annecy.</p>
+      <div class="hero-ctas">
+        <a class="btn filled big" href="#demande">Recevoir mes 3 idées de reels +</a>
+        <a class="btn big" href="#realisations">Voir nos réalisations</a>
+      </div>
+      <p class="offer">Un appel de 20 minutes, 3 idées de reels pensées pour votre activité. Sans engagement.</p>
+    </div>
+    <div class="reels" aria-label="Extraits de vidéos tournées par IRO">
+      <div class="reel"><video src="/assets/lp/axial-design-ordi-pancake-boucle.mp4" poster="/assets/lp/axial-design-ordi-pancake-boucle.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><span>axial design</span></div>
+      <div class="reel"><video src="/assets/lp/super-u-pontcharra-clients-boucle.mp4" poster="/assets/lp/super-u-pontcharra-clients-boucle.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><span>Super U Pontcharra</span></div>
+      <div class="reel"><video src="/assets/lp/poderm-trend-noel-boucle.mp4" poster="/assets/lp/poderm-trend-noel-boucle.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><span>PODERM</span></div>
+    </div>
+  </section>
+
+  <section class="logos" aria-label="Ils nous confient leurs contenus">
+    <small>Ils nous confient leurs contenus</small>
+    <b>axial design</b><b>PODERM</b><b>Super U Pontcharra</b>
+  </section>
+
+  <section>
+    <span class="kicker">Le constat</span>
+    <h2>Vous savez qu'il faut publier<span class="dot">.</span> Mais…</h2>
+    <div class="pains">
+      <div class="pain"><strong>Pas le temps</strong><p>Entre les clients, l'équipe et la gestion, les réseaux passent toujours après.</p></div>
+      <div class="pain"><strong>Pas d'idées</strong><p>Vous ne savez plus quoi filmer, ni quelles tendances suivre dans votre métier.</p></div>
+      <div class="pain"><strong>Des vidéos qui ne vendent pas</strong><p>Filmées vite au téléphone, elles ne donnent ni envie de venir, ni envie d'acheter.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="kicker">La méthode</span>
+    <h2>On s'occupe de tout<span class="dot">.</span> Vous validez<span class="dot">.</span></h2>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h3>Comprendre</h3><p>Un appel pour cerner votre activité, vos clients et vos objectifs.</p></div>
+      <div class="step"><span class="n">02</span><h3>Imaginer</h3><p>Un calendrier éditorial avec les tendances de votre secteur.</p></div>
+      <div class="step"><span class="n">03</span><h3>Produire</h3><p>On tourne chez vous, puis on monte, sous-titre et habille chaque vidéo.</p></div>
+      <div class="step"><span class="n">04</span><h3>Diffuser</h3><p>Légendes et publication sur Instagram et TikTok, après votre validation.</p></div>
+    </div>
+    <ul class="promises">
+      <li>Une seule équipe pour la stratégie, le tournage et le montage : vous n'avez rien à coordonner.</li>
+      <li>Votre calendrier éditorial arrive 7 jours avant chaque tournage, avec des tendances de votre secteur.</li>
+      <li>Vos montages sont prêts 3 à 4 jours après le tournage.</li>
+      <li>La créativité d'un créateur, la rigueur d'une agence.</li>
+    </ul>
+  </section>
+
+  <section id="realisations">
+    <span class="kicker">Réalisations</span>
+    <h2>Des marques nationales comme des commerces locaux<span class="dot">.</span></h2>
+    <div class="cases">
+      <a class="case" href="/realisations/axial-design/">
+        <div class="reel"><video data-src="/assets/lp/axial-design-extrait-boucle.mp4" poster="/assets/lp/axial-design-extrait-boucle.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>axial design</h3>
+        <p class="hl">155 000 vues sur un seul reel</p>
+        <p class="sect">Agencement et espaces sur-mesure · interviews, portraits métiers, trends d'équipe</p>
+        <span class="more">Voir l'étude de cas</span>
+      </a>
+      <a class="case" href="/realisations/super-u-pontcharra/">
+        <div class="reel"><video data-src="/assets/lp/super-u-pontcharra-reel-boucle.mp4" poster="/assets/lp/super-u-pontcharra-reel-boucle.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>Super U Pontcharra</h3>
+        <p class="hl">87 300 vues en deux mois</p>
+        <p class="sect">Grande distribution · 3 à 4 reels publiés chaque semaine</p>
+        <span class="more">Voir l'étude de cas</span>
+      </a>
+      <a class="case" href="/realisations/poderm/">
+        <div class="reel"><video data-src="/assets/lp/poderm-trend-automne-boucle.mp4" poster="/assets/lp/poderm-trend-automne-boucle.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>PODERM</h3>
+        <p class="hl">Trends, UGC et vidéos produit</p>
+        <p class="sect">Marque de soins distribuée dans plus de 9 000 pharmacies</p>
+        <span class="more">Voir l'étude de cas</span>
+      </a>
+    </div>
+    <div class="figures">
+      <div class="fig"><b>279 000</b><span>vues cumulées sur 24 reels d'axial design</span></div>
+      <div class="fig"><b>155 000</b><span>vues pour un seul reel, 255 fois le nombre d'abonnés</span></div>
+      <div class="fig"><b>87 300</b><span>vues en deux mois pour Super U Pontcharra</span></div>
+      <div class="fig"><b>6</b><span>reels de Super U au-delà de 5 000 vues, plus de 3 fois ses abonnés</span></div>
+    </div>
+    <p class="src">Compteurs publics Instagram des comptes clients, relevés le 15 décembre 2026.</p>
+  </section>
+
+  <section>
+    <span class="kicker">L'accompagnement</span>
+    <h2>Un rythme qui vous ressemble<span class="dot">.</span></h2>
+    <div class="split">
+      <div class="box">
+        <h3>Ce qui est inclus</h3>
+        <ul>
+          <li>La stratégie et le calendrier éditorial</li>
+          <li>Le tournage chez vous, à Annecy et alentour</li>
+          <li>Le montage, les sous-titres et la musique</li>
+          <li>La rédaction des légendes</li>
+          <li>La publication sur Instagram et TikTok</li>
+          <li>Un seul interlocuteur du début à la fin</li>
+        </ul>
+        <p>De 1 à 3 vidéos par semaine, selon votre activité et vos objectifs. On cale le rythme ensemble pendant l'appel.</p>
+      </div>
+      <div class="box test">
+        <h3>Pas encore sûr ? Commencez par un tournage test.</h3>
+        <p>4 contenus tournés en une demi-journée chez vous. Si vous signez ensuite, le tournage test est déduit de votre premier mois.</p>
+        <a class="btn" href="#demande">En parler pendant l'appel +</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="kicker">Questions</span>
+    <h2>Avant de se lancer<span class="dot">.</span></h2>
+    <div class="faq">
+      <details><summary>Où tournez-vous ?</summary><p>Chez vous, dans vos locaux. On intervient à Annecy et dans toute la Haute-Savoie, en Savoie, en Isère et à Genève.</p></details>
+      <details><summary>En combien de temps ai-je mes vidéos ?</summary><p>Votre calendrier éditorial arrive 7 jours avant chaque tournage, et les montages sont prêts 3 à 4 jours après.</p></details>
+      <details><summary>Qui publie les vidéos ?</summary><p>Nous, si vous le souhaitez : légendes, sous-titres et publication sur Instagram et TikTok. Vous validez chaque contenu avant sa mise en ligne.</p></details>
+      <details><summary>Travaillez-vous avec des petites entreprises ?</summary><p>Oui. IRO accompagne aussi bien des commerces locaux que des marques nationales : la qualité ne dépend pas de la taille du budget.</p></details>
+      <details><summary>Combien ça coûte ?</summary><p>Le tarif dépend de votre secteur d'activité. On vous le donne pendant l'appel de 20 minutes, une fois vos besoins compris.</p></details>
+    </div>
+  </section>
+
+  <section class="ask" id="demande">
+    <span class="kicker" style="color:rgba(10,10,10,.6)">Moins d'une minute</span>
+    <h2>Recevez 3 idées de reels pour votre activité<span class="dot">.</span></h2>
+    <p class="lead">Dites-nous qui vous êtes : on vous recontacte pour un appel de 20 minutes et on vous envoie 3 idées de reels pensées pour votre métier.</p>
+
+    <form class="form" id="lpForm" name="demande-reseaux-sociaux" method="POST" action="/merci/?suite=rdv" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="demande-reseaux-sociaux">
+      <p class="hp"><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="gclid">
+      <input type="hidden" name="utm_source">
+      <input type="hidden" name="utm_medium">
+      <input type="hidden" name="utm_campaign">
+      <input type="hidden" name="utm_term">
+      <input type="hidden" name="secteur_annonce">
+      <input type="hidden" name="page">
+
+      <div class="f"><label for="nom">Prénom et nom <i>*</i></label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+      <div class="f"><label for="entreprise">Entreprise <i>*</i></label><input id="entreprise" name="entreprise" type="text" autocomplete="organization" required></div>
+      <div class="f"><label for="telephone">Téléphone ou WhatsApp <i>*</i></label><input id="telephone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="f"><label for="email">E-mail <i>*</i></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="secteur">Secteur <i>*</i></label>
+        <select id="secteur" name="secteur" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option>Restaurant / bar</option>
+          <option>Hôtellerie</option>
+          <option>Commerce</option>
+          <option>Grande distribution</option>
+          <option>Beauté / bien-être</option>
+          <option>Immobilier</option>
+          <option>Marque / e-commerce</option>
+          <option>Entreprise B2B</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="f"><label for="zone">Où êtes-vous ? <i>*</i></label>
+        <select id="zone" name="zone" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option>Annecy</option>
+          <option>Haute-Savoie</option>
+          <option>Savoie</option>
+          <option>Isère</option>
+          <option>Genève</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="f full"><label>Objectif principal <i>*</i></label>
+        <div class="chips" role="radiogroup" aria-label="Objectif principal">
+          <label><input type="radio" name="objectif" value="Plus de clients" required><span>Plus de clients</span></label>
+          <label><input type="radio" name="objectif" value="Notoriété"><span>Notoriété</span></label>
+          <label><input type="radio" name="objectif" value="Recrutement"><span>Recrutement</span></label>
+          <label><input type="radio" name="objectif" value="Lancement ou ouverture"><span>Lancement ou ouverture</span></label>
+          <label><input type="radio" name="objectif" value="Autre"><span>Autre</span></label>
+        </div>
+      </div>
+      <div class="f full"><label>Budget mensuel envisagé <i>*</i></label>
+        <div class="chips" role="radiogroup" aria-label="Budget mensuel envisagé">
+          <label><input type="radio" name="budget" value="Moins de 500 €" required><span>Moins de 500 €</span></label>
+          <label><input type="radio" name="budget" value="500 à 900 €"><span>500 à 900 €</span></label>
+          <label><input type="radio" name="budget" value="900 à 1 500 €"><span>900 à 1 500 €</span></label>
+          <label><input type="radio" name="budget" value="Plus de 1 500 €"><span>Plus de 1 500 €</span></label>
+          <label><input type="radio" name="budget" value="Non précisé"><span>Je ne sais pas encore</span></label>
+        </div>
+      </div>
+      <div class="f full"><label>Démarrage souhaité <i>*</i></label>
+        <div class="chips" role="radiogroup" aria-label="Démarrage souhaité">
+          <label><input type="radio" name="demarrage" value="Ce mois-ci" required><span>Ce mois-ci</span></label>
+          <label><input type="radio" name="demarrage" value="Dans 1 à 3 mois"><span>Dans 1 à 3 mois</span></label>
+          <label><input type="radio" name="demarrage" value="Plus tard"><span>Plus tard</span></label>
+        </div>
+      </div>
+      <div class="f full"><label for="site">Site ou compte Instagram</label><input id="site" name="site" type="text" placeholder="@votrecompte ou votresite.fr" autocomplete="url"></div>
+      <div class="f full"><label for="message">Un mot sur votre projet</label><textarea id="message" name="message" placeholder="Facultatif"></textarea></div>
+
+      <div class="err" id="lpErr" role="alert">L'envoi n'a pas fonctionné. Réessayez, ou écrivez-nous à <a href="mailto:contact@iro-agency.com">contact@iro-agency.com</a> ou au <a href="tel:+33684609626">06 84 60 96 26</a>.</div>
+      <div class="send">
+        <button class="btn" type="submit" id="lpSend">Recevoir mes 3 idées +</button>
+        <small>Vos réponses servent uniquement à vous recontacter. Voir notre <a href="/confidentialite/">politique de confidentialité</a>.</small>
+      </div>
+    </form>
+  </section>
+</main>
+
+<a class="sticky-cta" id="stickyCta" href="#demande">Recevoir mes 3 idées de reels +</a>
+
+<footer>
+  <a href="/"><img src="/assets/logo-iro-sm.webp" alt="IRO Agency" width="30" height="20" loading="lazy"></a>
+  <p class="footer-id">IRO Agency · Agence de création de contenus à Annecy, Haute-Savoie · <a href="mailto:contact@iro-agency.com">contact@iro-agency.com</a> · <a href="tel:+33684609626">06 84 60 96 26</a></p>
+  <div class="socials"><a href="https://www.instagram.com/iro_agency/" target="_blank" rel="noopener">Instagram</a></div>
+  <div class="legal"><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a></div>
+</footer>
+
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var form = document.getElementById('lpForm');
+
+  // Titre et secteur selon le lien de l'annonce (?secteur=… ou ?zone=geneve)
+  var titles = {
+    restaurant: ['Des vidéos qui donnent faim. Tournées dans votre restaurant.', 'Restaurant / bar'],
+    hotel: ['Des contenus qui donnent envie de réserver. Tournés dans votre hôtel.', 'Hôtellerie'],
+    immobilier: ["Devenez l'agent immobilier qu'on voit partout.", 'Immobilier']
+  };
+  var s = (q.get('secteur') || '').toLowerCase(), z = (q.get('zone') || '').toLowerCase();
+  var h1 = document.getElementById('lpTitle');
+  var dotted = function(t){ return t.replace(/\./g, '<span class="dot">.</span>'); };
+  if (titles[s]) { h1.innerHTML = dotted(titles[s][0]); form.secteur.value = titles[s][1]; }
+  else if (z === 'geneve') { h1.innerHTML = dotted('Votre agence de contenus vidéo, à 45 minutes de Genève.'); }
+  if (z === 'geneve') form.zone.value = 'Genève';
+
+  // Champs cachés : d'où vient la demande (annonce, mot-clé), sans aucun cookie
+  ['gclid','utm_source','utm_medium','utm_campaign','utm_term'].forEach(function(k){ if (q.get(k)) form[k].value = q.get(k).slice(0, 200); });
+  form.secteur_annonce.value = s || z;
+  form.page.value = location.pathname;
+
+  // Envoi sans quitter la page, puis page de remerciement adaptée
+  var send = document.getElementById('lpSend'), err = document.getElementById('lpErr');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    send.disabled = true; send.textContent = 'Envoi…'; err.style.display = 'none';
+    var data = new FormData(form);
+    var suite = (data.get('budget') === 'Moins de 500 €' || data.get('zone') === 'Autre') ? 'email' : 'rdv';
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); location.href = '/merci/?suite=' + suite; })
+      .catch(function(){ send.disabled = false; send.textContent = 'Recevoir mes 3 idées +'; err.style.display = 'block'; });
+  });
+
+  // Vidéos des études de cas : lecture seulement quand elles sont à l'écran
+  var vids = document.querySelectorAll('video[data-src]');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var v = en.target;
+        if (en.isIntersecting) { if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+        else if (v.src) v.pause();
+      });
+    }, { rootMargin: '120px' });
+    vids.forEach(function(v){ io.observe(v); });
+  }
+
+  // Bouton fixe sur mobile, masqué quand le formulaire est visible
+  var sticky = document.getElementById('stickyCta'), ask = document.getElementById('demande'), hero = document.querySelector('.hero-ctas');
+  if ('IntersectionObserver' in window) {
+    var seen = { ask: false, hero: true };
+    var upd = function(){ sticky.classList.toggle('hide', seen.ask || seen.hero); };
+    new IntersectionObserver(function(en){ en.forEach(function(x){ seen[x.target === ask ? 'ask' : 'hero'] = x.isIntersecting; }); upd(); }).observe(ask);
+    new IntersectionObserver(function(en){ en.forEach(function(x){ seen.hero = x.isIntersecting; }); upd(); }).observe(hero);
+    upd();
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>Merci — IRO Agency</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/page.css">
+<style>
+  .thanks{max-width:760px;}
+  .thanks h1 .dot{color:var(--accent);}
+  .thanks .msg{margin-top:22px;font-size:18px;line-height:1.6;}
+  .thanks .msg+.msg{margin-top:10px;color:var(--cream-dim);font-size:16px;}
+  .thanks .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;}
+  .thanks .wa{background:var(--accent);border-color:var(--accent);color:var(--cream);}
+  .thanks .wa:hover{background:var(--cream);border-color:var(--cream);color:var(--black);}
+  .variant{display:none;}
+  .next{margin-top:64px;padding-top:34px;border-top:1px solid var(--cream-faint);}
+  .next ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px;}
+  .next a{display:block;border:1px solid var(--cream-faint);border-radius:20px;padding:16px 18px;transition:border-color .2s ease;}
+  .next a:hover{border-color:var(--cream-dim);}
+  .next strong{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:24px;text-transform:uppercase;}
+  .next span{display:block;margin-top:2px;font-size:13px;color:var(--cream-dim);}
+  @media (max-width:600px){.thanks .acts .btn{width:100%;text-align:center;}}
+</style>
+</head>
+<body>
+<header class="pg-head">
+  <a class="pg-logo" href="/"><img src="/assets/logo-iro-sm.webp" alt="IRO Agency — accueil" width="51" height="34"></a>
+  <a class="btn" href="/">Retour au site</a>
+</header>
+
+<main class="pg thanks">
+  <span class="kicker">Demande envoyée</span>
+  <h1>Merci, c'est bien reçu<span class="dot">.</span></h1>
+
+  <div class="variant" data-suite="rdv">
+    <p class="msg">Roméo vous écrit sur WhatsApp dans les 2 heures ouvrées pour caler votre appel de 20 minutes.</p>
+    <p class="msg">Vos 3 idées de reels vous arrivent dans les 24 heures qui suivent l'appel.</p>
+    <div class="acts">
+      <a class="btn wa" href="https://wa.me/33684609626?text=Bonjour%20IRO%2C%20je%20viens%20d%27envoyer%20une%20demande%20sur%20votre%20site." target="_blank" rel="noopener">Nous écrire sur WhatsApp +</a>
+      <a class="btn" href="tel:+33684609626">06 84 60 96 26</a>
+    </div>
+  </div>
+
+  <div class="variant" data-suite="email">
+    <p class="msg">On étudie votre demande et on vous répond par e-mail dans les prochains jours.</p>
+    <p class="msg">Une question d'ici là ? Écrivez-nous à <a href="mailto:contact@iro-agency.com" style="text-decoration:underline">contact@iro-agency.com</a>.</p>
+  </div>
+
+  <div class="variant" data-suite="contact">
+    <p class="msg">Votre message est bien arrivé. On revient vers vous rapidement pour caler un premier échange.</p>
+    <p class="msg">Pressé ? Appelez-nous au <a href="tel:+33684609626" style="text-decoration:underline">06 84 60 96 26</a>.</p>
+  </div>
+
+  <div class="next">
+    <span class="kicker">En attendant</span>
+    <ul>
+      <li><a href="/realisations/axial-design/"><strong>axial design</strong><span>155 000 vues sur un seul reel</span></a></li>
+      <li><a href="/realisations/super-u-pontcharra/"><strong>Super U Pontcharra</strong><span>87 300 vues en deux mois</span></a></li>
+      <li><a href="/realisations/poderm/"><strong>PODERM</strong><span>Trends, UGC et vidéos produit</span></a></li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <a href="/"><img src="/assets/logo-iro-sm.webp" alt="IRO Agency" width="30" height="20" loading="lazy"></a>
+  <p class="footer-id">IRO Agency · Agence de création de contenus à Annecy, Haute-Savoie · <a href="mailto:contact@iro-agency.com">contact@iro-agency.com</a> · <a href="tel:+33684609626">06 84 60 96 26</a></p>
+  <div class="socials"><a href="https://www.instagram.com/iro_agency/" target="_blank" rel="noopener">Instagram</a></div>
+  <div class="legal"><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a></div>
+</footer>
+
+<script>
+(function(){
+  var suite = new URLSearchParams(location.search).get('suite');
+  if (['rdv','email','contact'].indexOf(suite) < 0) suite = 'contact';
+  var el = document.querySelector('.variant[data-suite="' + suite + '"]');
+  if (el) el.style.display = 'block';
+  // Mesure des conversions Google Ads : à brancher ici avec le bandeau de consentement
+  // (« Formulaire qualifié envoyé » si suite=rdv, « Lead non qualifié » si suite=email).
+})();
+</script>
+<noscript><style>.variant[data-suite="contact"]{display:block}</style></noscript>
+</body>
+</html>
