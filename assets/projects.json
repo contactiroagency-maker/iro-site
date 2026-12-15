@@ -235,6 +235,86 @@
           "caption": "Opération de Noël en magasin"
         }
       ]
+    },
+    {
+      "slug": "la-cave-chez-max",
+      "title": "La Cave chez Max",
+      "tags": [
+        "Bar à vin",
+        "Humour",
+        "Soirées"
+      ],
+      "image": "assets/portfolio/la-cave-chez-max-machine.jpg",
+      "video": "assets/portfolio/la-cave-chez-max-extrait.mp4",
+      "highlight": "99 300 vues sur un seul reel",
+      "secteur": "Bar à vin, cocktails et tapas · Chasselay (Rhône)",
+      "depuis": "Compte Instagram lancé par IRO au printemps 2026",
+      "description": "La Cave chez Max est un bar à vin de Chasselay, près de Lyon. Nous avons lancé son compte Instagram au printemps 2026 : une série d'humour sur la vie d'une cave à vin, jouée par l'équipe, et les rendez-vous du bar, des soirées DJ aux idées cadeaux de Noël.",
+      "kpis": [
+        {
+          "value": "600 000",
+          "label": "vues cumulées sur les 75 reels du compte"
+        },
+        {
+          "value": "99 300",
+          "label": "vues pour « Les fameux verres qui se cassent tout seuls », 97 fois le nombre d'abonnés"
+        },
+        {
+          "value": "30",
+          "label": "reels au-delà de 5 000 vues, près de 5 fois le nombre d'abonnés"
+        },
+        {
+          "value": "3",
+          "label": "reels par semaine en moyenne de mars à septembre"
+        }
+      ],
+      "kpiSource": "Compteurs publics Instagram du compte @lacavechezmax (1 024 abonnés), relevés le 15 décembre 2026 sur les 75 reels publiés du 30 mars au 13 décembre 2026. Total arrondi : les compteurs au-delà de 10 000 vues sont affichés au millier près.",
+      "sections": [
+        {
+          "title": "Notre parti pris",
+          "text": "Faire rire avant de vendre. Les sketchs joués par l'équipe donnent envie de passer la porte, et les clients reconnaissent ensuite les visages derrière le comptoir."
+        },
+        {
+          "title": "Ce qu'on produit",
+          "text": "Une série d'humour « vie de cave à vin », de l'ouverture à la fermeture ; les annonces de soirées, comme le DJ set du 31 juillet ; les cocktails et les produits de la cave, des coffrets aux paniers garnis de Noël ; des photos pour les publications et la carte."
+        },
+        {
+          "title": "Résultats",
+          "text": "75 reels ont cumulé près de 600 000 vues. « Les fameux verres qui se cassent tout seuls » a atteint 99 300 vues, soit 97 fois le nombre d'abonnés, et 30 reels dépassent 5 000 vues : le compte touche bien au-delà des habitués du bar."
+        }
+      ],
+      "socials": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/lacavechezmax/"
+        },
+        {
+          "label": "Site",
+          "url": "https://la-cave-chez-max.webflow.io"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/portfolio/la-cave-chez-max-machine.mp4",
+          "poster": "assets/portfolio/la-cave-chez-max-machine.jpg",
+          "caption": "« Nettoie la machine après le rush » · série vie de cave"
+        },
+        {
+          "src": "assets/portfolio/la-cave-chez-max-ouverture-fermeture.mp4",
+          "poster": "assets/portfolio/la-cave-chez-max-ouverture-fermeture.jpg",
+          "caption": "« L'équipe ouverture vs l'équipe fermeture »"
+        },
+        {
+          "src": "assets/portfolio/la-cave-chez-max-coffret-noel.mp4",
+          "poster": "assets/portfolio/la-cave-chez-max-coffret-noel.jpg",
+          "caption": "Idées cadeaux de Noël · coffrets de la cave"
+        },
+        {
+          "src": "assets/portfolio/la-cave-chez-max-cocktails.mp4",
+          "poster": "assets/portfolio/la-cave-chez-max-cocktails.jpg",
+          "caption": "Les cocktails de la maison"
+        }
+      ]
     }
   ]
 }
