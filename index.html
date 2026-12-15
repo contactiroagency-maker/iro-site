@@ -4,14 +4,74 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0a">
-<title>IRO — Agence de création de contenus | Annecy</title>
-<meta name="description" content="IRO est une agence de création de contenus spécialisée dans les réseaux sociaux. Une qualité de production premium, la réactivité d'un créateur, l'accompagnement d'un partenaire.">
-<link rel="icon" href="assets/logo-iro.png">
-<script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<title>IRO Agency — Agence réseaux sociaux et création de contenus à Annecy</title>
+<meta name="description" content="Agence de création de contenus et de gestion des réseaux sociaux à Annecy : stratégie, tournages dans vos locaux, reels, TikTok et publication. Haute-Savoie, Savoie, Isère et Genève.">
+<link rel="canonical" href="https://iro-agency.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="IRO Agency">
+<meta property="og:url" content="https://iro-agency.com/">
+<meta property="og:title" content="IRO Agency — Agence réseaux sociaux et création de contenus à Annecy">
+<meta property="og:description" content="Stratégie, tournages dans vos locaux, reels et TikTok : une seule équipe pour vos réseaux sociaux, en Haute-Savoie, Savoie, Isère et à Genève.">
+<meta property="og:image" content="https://iro-agency.com/assets/og-iro.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IRO Agency, agence de création de contenus à Annecy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://iro-agency.com/#agence",
+      "name": "IRO Agency",
+      "alternateName": "IRO",
+      "url": "https://iro-agency.com/",
+      "logo": "https://iro-agency.com/assets/icon-512.png",
+      "image": "https://iro-agency.com/assets/og-iro.jpg",
+      "description": "Agence de création de contenus et de gestion des réseaux sociaux basée à Annecy : stratégie social media, tournages dans vos locaux, reels, vidéos TikTok, shootings photo, montage et publication.",
+      "telephone": "+33684609626",
+      "email": "contact@iro-agency.com",
+      "foundingDate": "2025-04",
+      "founder": [
+        {"@type": "Person", "name": "Roméo Sorzio"},
+        {"@type": "Person", "name": "Ilona Nicoud"}
+      ],
+      "address": {"@type": "PostalAddress", "addressLocality": "Annecy", "addressRegion": "Haute-Savoie", "addressCountry": "FR"},
+      "areaServed": [
+        {"@type": "City", "name": "Annecy"},
+        {"@type": "AdministrativeArea", "name": "Haute-Savoie"},
+        {"@type": "AdministrativeArea", "name": "Savoie"},
+        {"@type": "AdministrativeArea", "name": "Isère"},
+        {"@type": "City", "name": "Genève"}
+      ],
+      "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00"}],
+      "knowsAbout": ["Gestion des réseaux sociaux", "Création de contenus", "Reels Instagram", "Vidéos TikTok", "Tournage vidéo", "Shooting photo", "Stratégie social media"],
+      "sameAs": ["https://www.instagram.com/iro_agency/"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://iro-agency.com/#site",
+      "url": "https://iro-agency.com/",
+      "name": "IRO Agency",
+      "inLanguage": "fr-FR",
+      "publisher": {"@id": "https://iro-agency.com/#agence"}
+    }
+  ]
+}
+</script>
 <script>
-  window.addEventListener("DOMContentLoaded", () => {
-    if (window.netlifyIdentity) window.netlifyIdentity.on("init", user => {});
-  });
+  // Outil d'administration (/admin) : le script Netlify Identity n'est chargé que pour les liens d'invitation ou de réinitialisation
+  if (/(invite|recovery|confirmation|email_change)_token=|access_token=/.test(location.hash)) {
+    var s = document.createElement('script');
+    s.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+    s.onload = function(){ window.netlifyIdentity.on('login', function(){ document.location.href = '/admin/'; }); window.netlifyIdentity.init(); };
+    document.head.appendChild(s);
+  }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,6 +212,7 @@
     background:radial-gradient(ellipse at 50% 30%, #171512 0%, #0a0a0a 70%);
   }
   .hero-eyebrow{
+    font-weight:400;
     font-size:12px;
     letter-spacing:3px;
     color:var(--cream-dim);
@@ -170,6 +231,7 @@
     will-change:transform;
   }
   .hero-headline{
+    font-weight:700;
     font-size:clamp(28px,5.2vw,64px);
     margin-top:8px;
     max-width:900px;
@@ -332,6 +394,7 @@
   @media (max-width:900px){.portfolio-grid{grid-template-columns:1fr 1fr;}}
   @media (max-width:600px){.portfolio-grid{grid-template-columns:1fr;}}
   .port-card{
+    display:block;
     cursor:pointer;
     border-radius:var(--radius);
     overflow:hidden;
@@ -423,7 +486,7 @@
   .cs-secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:40px;}
   .cs-sec h4{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px;}
   .cs-sec p{color:var(--cream-dim);font-size:14.5px;line-height:1.65;}
-  .cs-cta{margin-top:40px;}
+  .cs-cta{margin-top:40px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
   .port-highlight{font-size:13px;color:var(--cream-dim);margin:0 0 12px;}
   @media (max-width:900px){
     .cs-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;scrollbar-width:none;}
@@ -476,7 +539,10 @@
     flex-wrap:wrap;gap:16px;
     font-size:13px;color:var(--cream-dim);
   }
-  footer img{height:20px;}
+  footer img{height:20px;width:auto;}
+  footer .footer-id{flex:1 1 320px;font-size:12.5px;line-height:1.6;}
+  footer .footer-id a{text-decoration:underline;text-underline-offset:3px;}
+  .faq-a a{text-decoration:underline;text-underline-offset:3px;}
   footer .legal{display:flex;gap:20px;}
   footer .socials{display:flex;gap:14px;}
 
@@ -706,15 +772,15 @@
 </div>
 
 <section class="hero">
-  <div class="hero-eyebrow">AGENCE DE CRÉATION DE CONTENUS — ANNECY</div>
+  <h1 class="hero-eyebrow">AGENCE DE CRÉATION DE CONTENUS — ANNECY</h1>
 
   <div class="hero-mark-stage" id="markStage">
-    <img src="assets/logo-iro.png" alt="IRO" class="hero-mark" id="heroMark" width="1536" height="1024" fetchpriority="high">
+    <img src="assets/logo-iro.webp" srcset="assets/logo-iro-sm.webp 768w, assets/logo-iro.webp 1536w" sizes="(max-width: 800px) 70vw, 560px" alt="IRO Agency" class="hero-mark" id="heroMark" width="1536" height="1024" fetchpriority="high">
   </div>
 
-  <h1 class="hero-headline display reveal-line" id="headline">
+  <p class="hero-headline display reveal-line" id="headline">
     <span>Nous ne créons pas de contenus. Nous créons de <span style="white-space:nowrap">l'attention<span class="accent-dot">.</span></span></span>
-  </h1>
+  </p>
 
   <div class="hero-cta">
     <a href="#contact" class="btn filled" data-magnetic>Discuter de votre projet +</a>
@@ -782,7 +848,7 @@
   <div class="portfolio-head">
     <span class="kicker">(03) Portfolio</span>
     <h2 class="display">Nos réalisations<span class="plus">+</span></h2>
-    <p>Les projets qu'on ajoute au fur et à mesure.</p>
+    <p>Reels, tournages et gestion de comptes pour des entreprises de Haute-Savoie, de Savoie et d'Isère.</p>
   </div>
   <div class="portfolio-grid" id="portfolioGrid"></div>
 </section>
@@ -819,7 +885,7 @@
     <div class="faq-list" id="faqList">
       <div class="faq-item">
         <div class="faq-q">Comment vous contacter ?<span class="faq-plus">+</span></div>
-        <div class="faq-a">Le plus simple est de remplir le formulaire ci-dessous ou de nous écrire directement — on revient vers vous rapidement pour caler un premier échange.</div>
+        <div class="faq-a">Le plus simple est de remplir le formulaire ci-dessous ou de nous écrire à <a href="mailto:contact@iro-agency.com">contact@iro-agency.com</a> — on revient vers vous rapidement pour caler un premier échange.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Quels sont vos tarifs ?<span class="faq-plus">+</span></div>
@@ -831,7 +897,19 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Où êtes-vous basés ?<span class="faq-plus">+</span></div>
-        <div class="faq-a">IRO est basée à Annecy et travaille avec des marques locales comme à distance, partout en France.</div>
+        <div class="faq-a">IRO est basée à Annecy. On intervient dans toute la Haute-Savoie, en Savoie, en Isère et à Genève, et on accompagne aussi des marques à distance, partout en France.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Que comprend un accompagnement ?<span class="faq-plus">+</span></div>
+        <div class="faq-a">La stratégie, le calendrier éditorial, le tournage dans vos locaux, le montage, la rédaction et la publication sur Instagram, TikTok, Facebook ou LinkedIn. Une seule équipe s'occupe de tout, vous validez.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Vous déplacez-vous pour les tournages ?<span class="faq-plus">+</span></div>
+        <div class="faq-a">Oui, on tourne chez vous : à Annecy, Chambéry, Aix-les-Bains, Grenoble ou Genève. Une demi-journée de tournage suffit souvent pour produire les vidéos du mois.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Créez-vous des vidéos pour TikTok et les reels Instagram ?<span class="faq-plus">+</span></div>
+        <div class="faq-a">Oui, c'est le cœur de notre travail : des vidéos verticales pensées pour Instagram et TikTok, avec une accroche dès les premières secondes, des sous-titres et les tendances du moment.</div>
       </div>
     </div>
   </div>
@@ -877,14 +955,14 @@
 <a class="float-cta" id="floatCta" href="#contact">Discuter de votre projet +</a>
 
 <footer>
-  <img src="assets/logo-iro.png" alt="IRO">
+  <img src="assets/logo-iro-sm.webp" alt="IRO Agency" width="30" height="20" loading="lazy">
+  <p class="footer-id">IRO Agency · Agence de création de contenus à Annecy, Haute-Savoie · <a href="mailto:contact@iro-agency.com">contact@iro-agency.com</a> · <a href="tel:+33684609626">06 84 60 96 26</a></p>
   <div class="socials">
-    <a href="#" target="_blank" rel="noopener">Instagram</a>
-    <a href="#" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.instagram.com/iro_agency/" target="_blank" rel="noopener">Instagram</a>
   </div>
   <div class="legal">
-    <a href="#">Mentions légales</a>
-    <a href="#">CGU</a>
+    <a href="/mentions-legales/">Mentions légales</a>
+    <a href="/confidentialite/">Confidentialité</a>
   </div>
 </footer>
 
@@ -1149,7 +1227,7 @@ let PROJECTS = [];
 function renderPortfolio(){
   if (!portfolioGrid) return;
   portfolioGrid.innerHTML = PROJECTS.map((p, i) => `
-    <div class="port-card" data-index="${i}" data-cursor="Voir">
+    <a class="port-card" ${p.slug ? `href="/realisations/${p.slug}/"` : ''} data-index="${i}" data-cursor="Voir">
       <div class="port-media">
         ${p.video
           ? `<video src="${p.video}"${p.image ? ` poster="${p.image}"` : ''} width="720" height="1280" muted loop playsinline webkit-playsinline preload="metadata" aria-label="${p.title}"></video>`
@@ -1160,11 +1238,15 @@ function renderPortfolio(){
         ${p.highlight ? `<p class="port-highlight">${p.highlight}</p>` : ''}
         <div class="port-tags">${(p.tags || []).map(t => `<span>${t}</span>`).join('')}</div>
       </div>
-    </div>
+    </a>
   `).join('');
 
   portfolioGrid.querySelectorAll('.port-card').forEach(card => {
-    card.addEventListener('click', () => openLightbox(PROJECTS[+card.dataset.index]));
+    card.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return; // ouverture dans un nouvel onglet : page du projet
+      e.preventDefault();
+      openLightbox(PROJECTS[+card.dataset.index]);
+    });
   });
 
   // Les extraits vidéo se lancent seulement quand la carte est visible (et jamais si l'utilisateur limite les animations)
@@ -1206,7 +1288,7 @@ function openLightbox(p){
       ${kpis ? `<div class="cs-kpis">${kpis}</div>${p.kpiSource ? `<p class="cs-source">${p.kpiSource}</p>` : ''}` : ''}
       ${galleryHtml ? `<div class="cs-gallery">${galleryHtml}</div>` : (!gallery.length && p.image ? `<img class="cs-cover" src="${p.image}" alt="${p.title}">` : '')}
       ${sections ? `<div class="cs-secs">${sections}</div>` : ''}
-      <div class="cs-cta"><a class="btn" href="#contact" id="csContact">Discuter de votre projet +</a></div>
+      <div class="cs-cta"><a class="btn" href="#contact" id="csContact">Discuter de votre projet +</a>${p.slug ? ` <a class="cs-pill cs-page" href="/realisations/${p.slug}/">Page du projet ↗</a>` : ''}</div>
     </article>
   `;
   lightbox.classList.add('open');
