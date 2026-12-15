@@ -346,7 +346,7 @@
     display:flex;align-items:center;justify-content:center;
     position:relative;overflow:hidden;
   }
-  .port-media img{width:100%;height:100%;object-fit:cover;}
+  .port-media img,.port-media video{width:100%;height:100%;object-fit:cover;display:block;}
   .port-placeholder{
     font-family:'Bebas Neue',sans-serif;
     font-size:13px;letter-spacing:2px;color:var(--cream-dim);
@@ -387,7 +387,7 @@
     .lightbox-inner{grid-template-columns:1fr;overflow-y:auto;max-height:90vh;}
   }
   .lightbox-media{background:#000;min-height:220px;}
-  .lightbox-media img{width:100%;height:100%;object-fit:cover;display:block;}
+  .lightbox-media img,.lightbox-media video{width:100%;height:100%;max-height:88vh;object-fit:cover;display:block;}
   .lightbox-body{padding:36px;position:relative;}
   .lightbox-close{
     position:absolute;top:18px;right:18px;
@@ -1106,7 +1106,9 @@ function renderPortfolio(){
   portfolioGrid.innerHTML = PROJECTS.map((p, i) => `
     <div class="port-card" data-index="${i}" data-cursor="Voir">
       <div class="port-media">
-        ${p.image ? `<img src="${p.image}" alt="${p.title}" loading="lazy">` : `<span class="port-placeholder">${p.title}</span>`}
+        ${p.video
+          ? `<video src="${p.video}"${p.image ? ` poster="${p.image}"` : ''} muted loop playsinline preload="none" aria-label="${p.title}"></video>`
+          : p.image ? `<img src="${p.image}" alt="${p.title}" loading="lazy">` : `<span class="port-placeholder">${p.title}</span>`}
       </div>
       <div class="port-info">
         <h3>${p.title}</h3>
@@ -1118,12 +1120,24 @@ function renderPortfolio(){
   portfolioGrid.querySelectorAll('.port-card').forEach(card => {
     card.addEventListener('click', () => openLightbox(PROJECTS[+card.dataset.index]));
   });
+
+  // Les extraits vidéo se lancent seulement quand la carte est visible (et jamais si l'utilisateur limite les animations)
+  const clips = portfolioGrid.querySelectorAll('.port-media video');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (clips.length && !reduceMotion && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.play().catch(() => {}); } else { e.target.pause(); }
+    }), { threshold: 0.4 });
+    clips.forEach(v => io.observe(v));
+  }
 }
 
 function openLightbox(p){
   lightboxInner.innerHTML = `
     <div class="lightbox-media">
-      ${p.image ? `<img src="${p.image}" alt="${p.title}">` : ''}
+      ${(p.reel || p.video)
+        ? `<video src="${p.reel || p.video}"${p.image ? ` poster="${p.image}"` : ''} controls autoplay muted loop playsinline></video>`
+        : p.image ? `<img src="${p.image}" alt="${p.title}">` : ''}
     </div>
     <div class="lightbox-body">
       <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">✕</button>
@@ -1137,6 +1151,7 @@ function openLightbox(p){
   document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
 }
 function closeLightbox(){
+  const v = lightboxInner.querySelector('video'); if (v) v.pause();
   lightbox.classList.remove('open');
   document.body.style.overflow = '';
 }

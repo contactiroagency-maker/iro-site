@@ -23,5 +23,7 @@ collections:
               - { name: "title", label: "Nom du client / projet", widget: "string" }
               - { name: "tags", label: "Tags", widget: "list", default: [] }
               - { name: "image", label: "Photo", widget: "image", required: false, choose_url: false }
+              - { name: "video", label: "Extrait vidéo de la carte (MP4, sans son, 8 à 15 s)", widget: "file", required: false, choose_url: false }
+              - { name: "reel", label: "Vidéo complète affichée au clic (MP4)", widget: "file", required: false, choose_url: false }
               - { name: "description", label: "Description", widget: "text", required: false }
               - { name: "link", label: "Lien (Instagram, TikTok...)", widget: "string", required: false }

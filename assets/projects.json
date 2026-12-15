@@ -1,25 +1,43 @@
 {
   "projects": [
     {
-      "title": "Premier projet à venir",
-      "tags": ["Bientôt"],
-      "image": "",
-      "description": "Notre premier projet client sera présenté ici très prochainement.",
+      "title": "axial design",
+      "tags": [
+        "B2B",
+        "Interview",
+        "Studio 86"
+      ],
+      "image": "assets/portfolio/axial-design.jpg",
+      "video": "assets/portfolio/axial-design-extrait.mp4",
+      "reel": "assets/portfolio/axial-design-film.mp4",
+      "description": "Au Studio 86, nous avons demandé aux équipes d'axial design de compléter une phrase : « axial design, le sens du… ». Un film choral pour les réseaux de la marque, dans le cadre d'un accompagnement mensuel depuis avril 2026.",
       "link": ""
     },
     {
-      "title": "Deuxième projet à venir",
-      "tags": ["Bientôt"],
-      "image": "",
-      "description": "",
+      "title": "PODERM",
+      "tags": [
+        "Marque",
+        "Trend",
+        "Produit"
+      ],
+      "image": "assets/portfolio/poderm.jpg",
+      "video": "assets/portfolio/poderm-trend-noel.mp4",
+      "reel": "",
+      "description": "Une trend de Noël pour PODERM : les flacons de vernis se succèdent dans un décor de fête, jusqu'au logo. Nous produisons les contenus photo et vidéo de la marque, des formats UGC aux lancements de produits.",
       "link": ""
     },
     {
-      "title": "Troisième projet à venir",
-      "tags": ["Bientôt"],
-      "image": "",
-      "description": "",
-      "link": ""
+      "title": "Super U Pontcharra",
+      "tags": [
+        "Commerce",
+        "Humour",
+        "Reels"
+      ],
+      "image": "assets/portfolio/super-u-pontcharra.jpg",
+      "video": "assets/portfolio/super-u-pontcharra-reel.mp4",
+      "reel": "",
+      "description": "« Les retraités aux courses un samedi matin à 10 h » : un reel d'humour tourné en rayon, plus de 6 800 vues sur le compte Instagram du magasin. Nous produisons chaque mois les contenus de Super U Pontcharra.",
+      "link": "https://www.instagram.com/superupontcharra/reel/DfxRcPzvl5Q/"
     }
   ]
 }
