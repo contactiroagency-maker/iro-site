@@ -396,6 +396,46 @@
   .lightbox-body h3{font-family:'Bebas Neue',sans-serif;font-size:30px;text-transform:uppercase;margin-bottom:14px;padding-right:30px;}
   .lightbox-body p{color:var(--cream-dim);font-size:15px;line-height:1.6;margin-bottom:20px;}
 
+  /* Fiche projet (étude de cas) */
+  .lightbox-inner{display:block;max-width:1060px;overflow-y:auto;max-height:90vh;overscroll-behavior:contain;}
+  .cs{position:relative;padding:48px 48px 44px;}
+  .cs .lightbox-close{position:fixed;top:18px;right:18px;z-index:5;width:44px;height:44px;border-radius:999px;background:rgba(22,21,19,.92);border:1px solid var(--cream-faint);}
+  .cs .kicker{display:block;margin-bottom:12px;}
+  .cs h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,5.4vw,60px);line-height:.95;text-transform:uppercase;padding-right:48px;}
+  .cs-meta{margin-top:12px;color:var(--cream-dim);font-size:12.5px;letter-spacing:.8px;text-transform:uppercase;}
+  .cs-lead{margin-top:20px;font-size:17px;line-height:1.6;max-width:760px;}
+  .cs-socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
+  .cs-pill{border:1px solid var(--cream-faint);border-radius:999px;padding:9px 18px;font-size:13px;letter-spacing:.3px;transition:border-color .2s ease,background .2s ease,color .2s ease;}
+  .cs-pill:hover{border-color:var(--cream);background:var(--cream);color:var(--black);}
+  .cs-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:32px;}
+  .cs-kpi{border:1px solid var(--cream-faint);border-radius:22px;padding:20px 20px 18px;}
+  .cs-kpi-v{display:block;font-family:'Bebas Neue',sans-serif;font-size:44px;line-height:1;color:var(--cream);}
+  .cs-kpi-l{display:block;margin-top:8px;font-size:13px;line-height:1.45;color:var(--cream-dim);}
+  .cs-source{margin-top:10px;font-size:11.5px;line-height:1.5;color:var(--cream-dim);}
+  .cs-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px;}
+  .cs-item video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block;}
+  .cs-item figcaption{margin-top:9px;font-size:12.5px;line-height:1.45;color:var(--cream-dim);}
+  .cs-cover{width:100%;border-radius:20px;margin-top:32px;display:block;}
+  .cs-secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:40px;}
+  .cs-sec h4{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px;}
+  .cs-sec p{color:var(--cream-dim);font-size:14.5px;line-height:1.65;}
+  .cs-cta{margin-top:40px;}
+  .port-highlight{font-size:13px;color:var(--cream-dim);margin:0 0 12px;}
+  @media (max-width:900px){
+    .cs-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;scrollbar-width:none;}
+    .cs-gallery::-webkit-scrollbar{display:none;}
+    .cs-item{flex:0 0 60%;scroll-snap-align:start;}
+  }
+  @media (max-width:600px){
+    .lightbox{padding:8px;}
+    .lightbox-inner{max-height:96vh;}
+    .cs{padding:34px 20px 28px;}
+    .cs-kpis{grid-template-columns:1fr 1fr;}
+    .cs-kpi{padding:16px 14px 14px;border-radius:18px;}
+    .cs-kpi-v{font-size:34px;}
+    .cs-lead{font-size:15.5px;}
+  }
+
   /* ---------- CTA / CONTACT ---------- */
   .cta{padding:160px 24px 80px;text-align:center;}
   .cta h2{font-size:clamp(34px,7vw,84px);}
@@ -1112,6 +1152,7 @@ function renderPortfolio(){
       </div>
       <div class="port-info">
         <h3>${p.title}</h3>
+        ${p.highlight ? `<p class="port-highlight">${p.highlight}</p>` : ''}
         <div class="port-tags">${(p.tags || []).map(t => `<span>${t}</span>`).join('')}</div>
       </div>
     </div>
@@ -1132,34 +1173,65 @@ function renderPortfolio(){
   }
 }
 
+// Fiche projet : contexte, chiffres clés, réseaux du client et plusieurs vidéos
 function openLightbox(p){
+  const socials = (p.socials || []).filter(s => s && s.url).map(s =>
+    `<a class="cs-pill" href="${s.url}" target="_blank" rel="noopener">${s.label} ↗</a>`).join('');
+  const kpis = (p.kpis || []).filter(k => k && k.value).map(k =>
+    `<div class="cs-kpi"><span class="cs-kpi-v">${k.value}</span><span class="cs-kpi-l">${k.label || ''}</span></div>`).join('');
+  const sections = (p.sections || []).filter(s => s && s.text).map(s =>
+    `<div class="cs-sec"><h4>${s.title || ''}</h4><p>${s.text}</p></div>`).join('');
+  let gallery = (p.gallery || []).filter(g => g && g.src);
+  if (!gallery.length && (p.reel || p.video)) gallery = [{ src: p.reel || p.video, poster: p.image, caption: '' }];
+  const galleryHtml = gallery.map(g => `
+    <figure class="cs-item">
+      <video src="${g.src}"${g.poster ? ` poster="${g.poster}"` : ''} controls playsinline preload="none" muted></video>
+      ${g.caption ? `<figcaption>${g.caption}</figcaption>` : ''}
+    </figure>`).join('');
+  const meta = [p.secteur, p.depuis].filter(Boolean).join(' · ');
+
   lightboxInner.innerHTML = `
-    <div class="lightbox-media">
-      ${(p.reel || p.video)
-        ? `<video src="${p.reel || p.video}"${p.image ? ` poster="${p.image}"` : ''} controls autoplay muted loop playsinline></video>`
-        : p.image ? `<img src="${p.image}" alt="${p.title}">` : ''}
-    </div>
-    <div class="lightbox-body">
+    <article class="cs">
       <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">✕</button>
+      <span class="kicker">Étude de cas</span>
       <h3>${p.title}</h3>
-      <p>${p.description || ''}</p>
-      ${p.link ? `<a class="btn" href="${p.link}" target="_blank" rel="noopener">Voir le projet</a>` : ''}
-    </div>
+      ${meta ? `<p class="cs-meta">${meta}</p>` : ''}
+      ${p.description ? `<p class="cs-lead">${p.description}</p>` : ''}
+      ${socials || p.link ? `<div class="cs-socials">${socials || `<a class="cs-pill" href="${p.link}" target="_blank" rel="noopener">Voir le projet ↗</a>`}</div>` : ''}
+      ${kpis ? `<div class="cs-kpis">${kpis}</div>${p.kpiSource ? `<p class="cs-source">${p.kpiSource}</p>` : ''}` : ''}
+      ${galleryHtml ? `<div class="cs-gallery">${galleryHtml}</div>` : (!gallery.length && p.image ? `<img class="cs-cover" src="${p.image}" alt="${p.title}">` : '')}
+      ${sections ? `<div class="cs-secs">${sections}</div>` : ''}
+      <div class="cs-cta"><a class="btn" href="#contact" id="csContact">Discuter de votre projet +</a></div>
+    </article>
   `;
   lightbox.classList.add('open');
+  lightboxInner.scrollTop = 0;
   document.body.style.overflow = 'hidden';
   document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  document.getElementById('csContact').addEventListener('click', closeLightbox);
+  const vids = lightboxInner.querySelectorAll('video');
+  vids.forEach(v => v.addEventListener('play', () => vids.forEach(o => { if (o !== v) o.pause(); })));
+  if (p.slug && history.replaceState) history.replaceState(null, '', '#projet-' + p.slug);
 }
 function closeLightbox(){
-  const v = lightboxInner.querySelector('video'); if (v) v.pause();
+  lightboxInner.querySelectorAll('video').forEach(v => v.pause());
   lightbox.classList.remove('open');
   document.body.style.overflow = '';
+  if (location.hash.startsWith('#projet-') && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
 }
 lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox(); });
 
 fetch('assets/projects.json?v=' + Date.now())
   .then(r => r.json())
-  .then(data => { PROJECTS = data.projects || []; renderPortfolio(); })
+  .then(data => {
+    PROJECTS = data.projects || [];
+    renderPortfolio();
+    // Lien direct vers une fiche : iro-agency.com/#projet-super-u-pontcharra
+    const m = location.hash.match(/^#projet-(.+)$/);
+    const p = m && PROJECTS.find(x => x.slug === decodeURIComponent(m[1]));
+    if (p) openLightbox(p);
+  })
   .catch(() => {});
 
 

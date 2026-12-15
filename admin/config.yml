@@ -20,10 +20,46 @@ collections:
             widget: "list"
             summary: "{{title}}"
             fields:
+              - { name: "slug", label: "Identifiant pour le lien direct (ex. super-u-pontcharra)", widget: "string", required: false }
               - { name: "title", label: "Nom du client / projet", widget: "string" }
               - { name: "tags", label: "Tags", widget: "list", default: [] }
-              - { name: "image", label: "Photo", widget: "image", required: false, choose_url: false }
+              - { name: "highlight", label: "Phrase courte sous le titre de la carte (ex. 155 000 vues sur un reel)", widget: "string", required: false }
+              - { name: "image", label: "Image de la carte (JPG 720 x 1280)", widget: "image", required: false, choose_url: false }
               - { name: "video", label: "Extrait vidéo de la carte (MP4, sans son, 8 à 15 s)", widget: "file", required: false, choose_url: false }
-              - { name: "reel", label: "Vidéo complète affichée au clic (MP4)", widget: "file", required: false, choose_url: false }
-              - { name: "description", label: "Description", widget: "text", required: false }
-              - { name: "link", label: "Lien (Instagram, TikTok...)", widget: "string", required: false }
+              - { name: "secteur", label: "Secteur du client", widget: "string", required: false }
+              - { name: "depuis", label: "Type et date de la collaboration", widget: "string", required: false }
+              - { name: "description", label: "Résumé de la collaboration", widget: "text", required: false }
+              - name: "kpis"
+                label: "Chiffres clés"
+                widget: "list"
+                required: false
+                summary: "{{value}} {{label}}"
+                fields:
+                  - { name: "value", label: "Chiffre", widget: "string" }
+                  - { name: "label", label: "Ce que mesure le chiffre", widget: "string" }
+              - { name: "kpiSource", label: "Source et date des chiffres", widget: "string", required: false }
+              - name: "sections"
+                label: "Paragraphes détaillés"
+                widget: "list"
+                required: false
+                summary: "{{title}}"
+                fields:
+                  - { name: "title", label: "Titre", widget: "string" }
+                  - { name: "text", label: "Texte", widget: "text" }
+              - name: "socials"
+                label: "Réseaux du client"
+                widget: "list"
+                required: false
+                summary: "{{label}}"
+                fields:
+                  - { name: "label", label: "Nom (Instagram, TikTok, site…)", widget: "string" }
+                  - { name: "url", label: "Lien", widget: "string" }
+              - name: "gallery"
+                label: "Vidéos de la fiche projet"
+                widget: "list"
+                required: false
+                summary: "{{caption}}"
+                fields:
+                  - { name: "src", label: "Vidéo (MP4)", widget: "file", choose_url: false }
+                  - { name: "poster", label: "Image de couverture (JPG)", widget: "image", required: false, choose_url: false }
+                  - { name: "caption", label: "Légende", widget: "string", required: false }
